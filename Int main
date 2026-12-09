@@ -1,0 +1,87 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+
+    string Professor;
+    string Course;
+
+    int Hours;
+    int OverloadedHours;
+    int UnderloadedHours;
+    int NormalHours;
+
+    cout << "========================================" << endl;
+    cout << "       FACULTY ASSIGNMENT SYSTEM" << endl;
+    cout << "========================================" << endl;
+
+    cout << "Enter Professor Name: ";
+    cin >> Professor;
+    cout << endl;
+
+    cout << "Enter Assigned Course: ";
+    cin >> Course;
+    cout << endl;
+
+    cout << "Enter Teaching Credit Hours: ";
+    cin >> Hours;
+    cout << endl;
+
+    cout << "========================================" << endl;
+    cout << "         FACULTY WORKLOAD REPORT" << endl;
+    cout << "========================================" << endl;
+
+    cout << "Professor: " << Professor << endl;
+    cout << "Assigned Course: " << Course << endl;
+    cout << "Teaching Hours: " << Hours << endl;
+
+    cout << "----------------------------------------" << endl;
+
+    if (Hours > 9) {
+
+        OverloadedHours = Hours - 9;
+        NormalHours = 9;
+
+        cout << "Workload Status: Overloaded" << endl;
+        cout << "Overloaded Hours: " << OverloadedHours << endl;
+        cout << "Normal Hours: " << NormalHours << endl;
+        cout << "Underloaded Hours: " << UnderloadedHours << endl;
+
+        cout << "Recommendation: Reduce Teaching Hours" << endl;
+
+    }
+
+    else if (Hours < 7) {
+
+        UnderloadedHours = 7 - Hours;
+        NormalHours = Hours;
+
+        cout << "Workload Status: Underloaded" << endl;
+        cout << "Underloaded Hours: " << UnderloadedHours << endl;
+        cout << "Normal Hours: " << NormalHours << endl;
+        cout << "Overloaded Hours: " << OverloadedHours << endl;
+
+        cout << "Recommendation: Assign Additional Courses" << endl;
+
+    }
+
+    else {
+
+        NormalHours = Hours;
+
+        cout << "Workload Status: Normal Workload" << endl;
+        cout << "Normal Hours: " << NormalHours << endl;
+        cout << "Overloaded Hours: " << OverloadedHours << endl;
+        cout << "Underloaded Hours: " << UnderloadedHours << endl;
+
+        cout << "Recommendation: Maintain Current Assignment" << endl;
+
+    }
+
+    cout << "----------------------------------------" << endl;
+    cout << "       END OF WORKLOAD REPORT" << endl;
+    cout << "========================================" << endl;
+
+    return 0;
+}
